@@ -1,0 +1,26 @@
+Instalasi React JS dan ChakraUI V3
+
+ (CRA Build Tool)
+
+1. Node version, npm version, npx version
+2. Jika pada visual code tidak bisa menggunakan npm pada terminal,
+lakukan Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+3. Instalasi React JS dan ChakraUI
+• npx create-react-app kopiku
+• npm install @chakra-ui/react @emotion/react
+• npx @chakra-ui/cli snippet add
+• npm install react-router-dom
+
+Instalasi React JS dan ChakraUI V3
+
+(Vite Build Tool)
+
+4. Node version, npm version, npx version
+5. Jika pada visual code tidak bisa menggunakan npm pada terminal,
+lakukan Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+6. Instalasi React JS dan ChakraUI
+• npm create vite@latest my-react-app
+• npm install @chakra-ui/react @emotion/react
+• npm i @chakra-ui/cli
+• npx @chakra-ui/cli snippet add
+• npm install react-router-dom
